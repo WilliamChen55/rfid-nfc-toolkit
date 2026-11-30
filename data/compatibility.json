@@ -20,6 +20,15 @@
       "notes": "Use the pm3 client bridge; firmware >= v4.19"
     },
     {
+      "name": "Proxmark5",
+      "type": "Reader/writer + bridge",
+      "frequencies": ["125 kHz", "13.56 MHz"],
+      "protocols": ["ISO14443-A", "ISO14443-B", "ISO15693"],
+      "transport": "serial",
+      "status": "reported",
+      "notes": "Next-gen platform with higher throughput; pm3-compatible client bridge"
+    },
+    {
       "name": "iCopy-XS",
       "type": "Standalone reader/writer",
       "frequencies": ["125 kHz", "13.56 MHz"],

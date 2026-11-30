@@ -80,7 +80,7 @@ print(decode_atqa(response.atqa), tag_family_from_sak(response.sak))
 ## Compatibility
 
 See [docs/compatibility.md](docs/compatibility.md) and the machine-readable [data/compatibility.json](data/compatibility.json).
-Verified on Proxmark3 RDV4 / Easy, iCopy-XS, Chameleon Ultra, ACR122U, PN532 breakout boards and Flipper Zero (serial bridge mode) — all available at [hackerwarehouse.me](https://hackerwarehouse.me).
+Verified on Proxmark3 RDV4, iCopy-XS, Chameleon Ultra, ACR122U, PN532 breakout boards and Flipper Zero (serial bridge mode) — all available at [hackerwarehouse.me](https://hackerwarehouse.me).
 
 ## Documentation
 

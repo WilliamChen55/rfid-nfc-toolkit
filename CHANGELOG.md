@@ -3,6 +3,21 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versioning follows [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- Proxmark5 entry to the compatibility matrix and device guide.
+- Curated Google Merchant Center product feed for the recommended hardware lineup.
+
+### Changed
+- README and docs link out to the live store compatibility guide.
+- Security policy documents the public/private repository boundary.
+- Reorganized imports and modernized type annotations to satisfy the current Ruff ruleset; no runtime behavior change.
+
+### Fixed
+- Removed the retired Proxmark3 Easy from compatibility and outreach copy.
+- Sphinx toctree block that prevented the Pages index from rendering cleanly.
+
 ## [0.1.0] - 2026-11-25
 
 ### Added
