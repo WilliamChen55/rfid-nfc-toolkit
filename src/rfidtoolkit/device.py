@@ -8,12 +8,12 @@ Nothing here performs credential recovery.
 from __future__ import annotations
 
 import json
+from collections.abc import Iterator
 from dataclasses import asdict, dataclass
-from typing import Iterator, List, Optional
 
 try:  # pragma: no cover - optional dependency at runtime
     from serial.tools import list_ports
-except Exception:  # pragma: no cover
+except ImportError:  # pragma: no cover
     list_ports = None
 
 
@@ -31,7 +31,7 @@ class DeviceInfo:
     port: str
     description: str
     hwid: str
-    serial_number: Optional[str] = None
+    serial_number: str | None = None
     vendor: str = "unknown"
 
     def to_json(self) -> str:
@@ -50,10 +50,10 @@ class Device:
     # -- discovery ----------------------------------------------------------
 
     @classmethod
-    def discover(cls) -> List["DeviceInfo"]:
+    def discover(cls) -> list[DeviceInfo]:
         if list_ports is None:
             return []
-        infos: List[DeviceInfo] = []
+        infos: list[DeviceInfo] = []
         for p in list_ports.comports():
             vendor = "unknown"
             if p.vid is not None and p.pid is not None:
@@ -70,7 +70,7 @@ class Device:
         return infos
 
     @classmethod
-    def autodetect(cls, baudrate: int = 115200) -> Optional["Device"]:
+    def autodetect(cls, baudrate: int = 115200) -> Device | None:
         infos = cls.discover()
         if not infos:
             return None
@@ -89,7 +89,7 @@ class Device:
             self._serial.close()
             self._serial = None
 
-    def __enter__(self) -> "Device":
+    def __enter__(self) -> Device:  # noqa: PYI034
         self.open()
         return self
 

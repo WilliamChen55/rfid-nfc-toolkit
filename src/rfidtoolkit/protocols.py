@@ -6,8 +6,8 @@ They perform decoding and checksum computation only; no key recovery.
 
 from __future__ import annotations
 
+from collections.abc import Iterable
 from dataclasses import dataclass
-from typing import Iterable, Optional
 
 # --- byte helpers -----------------------------------------------------------
 
@@ -137,7 +137,7 @@ def decode_atqb(atqb: bytes | str) -> AtqbInfo:
 # --- internals --------------------------------------------------------------
 
 
-def _to_bytes(data: bytes | str | Iterable[int], expected: Optional[int] = None) -> bytes:
+def _to_bytes(data: bytes | str | Iterable[int], expected: int | None = None) -> bytes:
     if isinstance(data, bytes):
         out = data
     elif isinstance(data, str):

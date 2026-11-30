@@ -8,8 +8,8 @@ from .device import Device, DeviceInfo
 from .protocols import (
     crc_a,
     crc_b,
-    decode_atqb,
     decode_atqa,
+    decode_atqb,
     format_uid,
     hex_bytes,
     tag_family_from_sak,
@@ -22,9 +22,9 @@ __all__ = [
     "crc_b",
     "decode_atqa",
     "decode_atqb",
-    "tag_family_from_sak",
     "format_uid",
     "hex_bytes",
+    "tag_family_from_sak",
 ]
 
 __version__ = "0.1.0"
