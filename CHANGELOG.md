@@ -10,6 +10,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 - Curated Google Merchant Center product feed for the recommended hardware lineup.
 - "Featured on Hackaday" badge and a media-coverage section in the README.
 - FAQ entries on 125 kHz / 134.2 kHz tags, phone-NFC limits and non-standard tags.
+- "How to identify an unknown RFID/NFC tag" guide, covering frequency triage and SAK-to-family mapping.
+- Per-page SEO titles and descriptions on the documentation site, plus `sitemap.xml` and `robots.txt`.
 
 ### Changed
 - README and docs link out to the live store compatibility guide.

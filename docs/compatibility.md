@@ -1,3 +1,8 @@
+---
+title: "Reader compatibility matrix — which devices this toolkit supports"
+description: "Verified and community-reported support for Proxmark3 RDV4, Proxmark5, iCopy-XS, Chameleon Ultra, Flipper Zero, ACR122U, PN532 and HackRF One."
+---
+
 # Compatibility Matrix
 
 Every device listed below is stocked at [hackerwarehouse.me](https://hackerwarehouse.me); see [products.md](products.md) for buying guidance, and the [store version of this table](https://hackerwarehouse.me/rfid-nfc-toolkit-compatibility/) for live product links.

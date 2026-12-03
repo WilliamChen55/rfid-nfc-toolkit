@@ -1,3 +1,8 @@
+---
+title: "Getting started with rfidtoolkit — install and read your first tag"
+description: "Install the RFID/NFC Toolkit in one editable pip install, connect a Proxmark3, Flipper Zero or ACR122U, and read a tag UID with the rfidtoolkit CLI."
+---
+
 # Getting Started
 
 ## Requirements

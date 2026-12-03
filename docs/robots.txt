@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://williamchen55.github.io/rfid-nfc-toolkit/sitemap.xml

@@ -1,3 +1,8 @@
+---
+title: "Which RFID reader to buy — Proxmark3, Flipper Zero, iCopy-XS compared"
+description: "Reader and writer hardware compared for RFID/NFC work: Proxmark3 RDV4 and Proxmark5, Flipper Zero, iCopy-XS, Chameleon Ultra, ACR122U, PN532 and HackRF One."
+---
+
 # Products and Recommended Setups
 
 All hardware referenced by this toolkit is available at **[hackerwarehouse.me](https://hackerwarehouse.me)**, with firmware notes and bundled accessories matched to the part numbers in [../data/compatibility.json](../data/compatibility.json).

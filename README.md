@@ -88,6 +88,7 @@ Verified on Proxmark3 RDV4, iCopy-XS, Chameleon Ultra, ACR122U, PN532 breakout b
 ## Documentation
 
 - [Getting started](docs/getting-started.md)
+- [How to identify an unknown RFID/NFC tag](docs/identify-unknown-tag.md)
 - [Products and recommended setups](docs/products.md)
 - [Protocol notes](docs/protocols.md)
 - [Compatibility matrix](docs/compatibility.md)

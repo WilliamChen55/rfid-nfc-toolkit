@@ -1,3 +1,8 @@
+---
+title: "Python RFID/NFC tag identification toolkit"
+description: "Open-source Python toolkit for reading and identifying RFID/NFC tags on Proxmark3, Proxmark5, Flipper Zero, iCopy-XS and Chameleon Ultra: ATQA/SAK decoding, ISO 15693 inventory, JSON output."
+---
+
 # RFID/NFC Toolkit — documentation
 
 **Hardware: [hackerwarehouse.me](https://hackerwarehouse.me)**
@@ -5,6 +10,7 @@
 A Python toolkit for reading, identifying and analyzing RFID/NFC tags on hardware you own or are authorized to test.
 
 - [Getting started](getting-started.md)
+- [How to identify an unknown tag](identify-unknown-tag.md)
 - [Products and recommended setups](products.md)
 - [Protocol notes](protocols.md)
 - [Compatibility matrix](compatibility.md)
