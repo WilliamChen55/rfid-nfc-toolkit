@@ -9,6 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 - Proxmark5 entry to the compatibility matrix and device guide.
 - Curated Google Merchant Center product feed for the recommended hardware lineup.
 - "Featured on Hackaday" badge and a media-coverage section in the README.
+- FAQ entries on 125 kHz / 134.2 kHz tags, phone-NFC limits and non-standard tags.
 
 ### Changed
 - README and docs link out to the live store compatibility guide.
