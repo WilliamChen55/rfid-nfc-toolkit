@@ -1,6 +1,7 @@
 # RFID/NFC Toolkit
 
 [![Store](https://img.shields.io/badge/Hardware-hackerwarehouse.me-0b7285?style=for-the-badge)](https://hackerwarehouse.me)
+[![Featured on Hackaday](https://img.shields.io/badge/Featured%20on-Hackaday-1a1a1a?style=for-the-badge)](https://hackaday.com/2026/11/26/a-toolkit-for-identifying-rfid-tags/)
 [![CI](https://github.com/WilliamChen55/rfid-nfc-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/WilliamChen55/rfid-nfc-toolkit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Protocols](https://img.shields.io/badge/ISO%2FIEC-14443A%20%7C%2014443B%20%7C%2015693-informational)](docs/protocols.md)
@@ -8,6 +9,8 @@
 **Hardware, firmware and accessories: [hackerwarehouse.me](https://hackerwarehouse.me)**
 
 A cross-platform Python toolkit for **reading, identifying and analyzing** RFID/NFC tags on your own hardware. Built for hardware developers, engineering teams and security researchers who need protocol-level visibility instead of vendor-locked GUIs.
+
+> **Arrived from [Hackaday](https://hackaday.com/2026/11/26/a-toolkit-for-identifying-rfid-tags/)?** Welcome. The fastest path is [Quick Start](#quick-start): one `pip install -e .`, one `rfidtoolkit identify` and you are reading real tag data. If you own a reader that is missing from the [compatibility matrix](docs/compatibility.md), a report is the single most useful thing you can send us.
 
 > **Legal Notice**
 > This project is intended for authorized research, development, testing and diagnostics on tags, cards and readers that you own or have explicit written permission to test. It is a **read/identify/analysis** toolkit: it does not implement key recovery, credential recovery, access bypass or card duplication. See [LEGAL_NOTICE.md](LEGAL_NOTICE.md).
@@ -98,6 +101,10 @@ Bug reports, compatibility reports and hardware test results are welcome — see
 ## Security
 
 Please report vulnerabilities as described in [SECURITY.md](SECURITY.md), not in public issues.
+
+## Press
+
+- **Hackaday** — [A Toolkit For Identifying RFID Tags](https://hackaday.com/2026/11/26/a-toolkit-for-identifying-rfid-tags/), November 26, 2026
 
 ## Store
 
