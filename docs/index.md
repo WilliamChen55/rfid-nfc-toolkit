@@ -15,6 +15,7 @@ A Python toolkit for reading, identifying and analyzing RFID/NFC tags on hardwar
 - [Protocol notes](protocols.md)
 - [Compatibility matrix](compatibility.md)
 - [FAQ](faq.md)
+- [Upstream hardware references](upstream-references.md)
 - [Legal notice](../LEGAL_NOTICE.md)
 
 ## What it does
